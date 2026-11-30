@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/profile.schema.json",
+  "display_name": "peter279k",
+  "bio": "當過行政組成員、講者。",
+  "avatar_url": "https://gravatar.com/peter279k",
+  "public_email": "peter279k@gmail.com",
+  "links": [
+    {
+      "type": "github",
+      "url": "https://github.com/peter279k"
+    },
+    {
+      "type": "website",
+      "url": "https://peter279k.github.io"
+    },
+    {
+      "type": "blog",
+      "url": "https://peterli.website"
+    },
+    {
+      "type": "slides",
+      "url": "https://slides.com/peter279k"
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/peter279k"
+    }
+  ]
+}
