@@ -2,7 +2,7 @@
   "name": "sitcon-credits-profiles",
   "private": true,
   "license": "MIT",
-  "packageManager": "pnpm@10.18.0",
+  "packageManager": "pnpm@12.26.0",
   "type": "module",
   "scripts": {
     "preinstall": "node scripts/ensure-pnpm.mjs",

@@ -22,7 +22,7 @@ jobs:
 
     steps:
       - name: Check out trusted base repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Collect profile PR context
         uses: ./.github/actions/collect-profile-pr-context
