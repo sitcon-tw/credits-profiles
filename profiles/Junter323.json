@@ -1,0 +1,37 @@
+{
+  "$schema": "../schemas/profile.schema.json",
+  "display_name": "御痕",
+  "bio": "",
+  "avatar_url": "https://github.com/Junter323.png?size=512",
+  "public_email": "SITCON@imwjs.me",
+  "links": [
+    {
+      "type": "website",
+      "url": "https://imwjs.me"
+    },
+    {
+      "type": "instagram",
+      "url": "https://www.instagram.com/wjs.0323/"
+    },
+    {
+      "type": "telegram",
+      "url": "https://t.me/Junter0323"
+    },
+    {
+      "type": "linkedin",
+      "url": "https://www.linkedin.com/in/jasonwang0323/"
+    },
+    {
+      "type": "facebook",
+      "url": "https://www.facebook.com/iwjs323/"
+    },
+    {
+      "type": "discord",
+      "url": "https://discord.com/users/246899233116913666"
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/Junter1523"
+    }
+  ]
+}
